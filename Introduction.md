@@ -4,4 +4,5 @@ These topics will include reasons for the upsurge of mathematics in the seventee
 
 Each of these topics had a big impact on the evolution of mathematics throughout the years, ultimately shaping it to be the subject we all love today.
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.dreamstime.com%2Fillustration%2Fmathematics.html&psig=AOvVaw3ROX7w0lDYrWcxh5NSd0jz&ust=1728088514603000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCNjlr8K984gDFQAAAAAdAAAAABAJ)
+
+![IMG_0229](https://github.com/user-attachments/assets/ff230f90-b903-46f5-bdc5-0216aa13002f)
