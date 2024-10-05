@@ -4,4 +4,6 @@ These topics occurred in 1600-1800 AD. We will dive into the reasons for the ups
 
 Each of these topics had a big impact on the evolution of mathematics throughout the years, ultimately shaping it to be the subject we all love today.
 
+
+
 ![IMG_0229](https://github.com/user-attachments/assets/23eecd02-4b43-4372-b675-aa2f115bcc0b)
