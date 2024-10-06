@@ -6,7 +6,7 @@
 ![3buDqF4oZrEByNRVBgYwmm-1200-80](https://github.com/user-attachments/assets/e1da89f7-f9cf-4588-bada-00c083c3aa28)
 
 
-### ### Mary Somerville
+### Mary Somerville
 
 
 Mary Somerville's journey into mathematics began secretly, reading Euclid by candlelight despite her parents’ fears that such studies would drive her “mad.” Yet, she became one of the most accomplished mathematicians and scientific leaders of her time. While Somerville managed to work within the constraints of a society ruled by men, she also both defied and maintained the societal norms during this time. In physics, Somerville conducted a series of groundbreaking experimental investigations. Working with advice from leading physicists William Wollaston and John Herschel, she explored the relationship between magnetism and sunlight using readily available materials available to her. Somerville discovered that long-term exposure to sunlight caused needles to become magnetized. The relationship between magnetism and light that Somerville proposed was widely discussed among European scholars, and her experiments were successfully repeated.
@@ -18,3 +18,8 @@ Somerville expanded upon Laplace's celestial mechanics to reveal the universalit
 
 
 ![Mary-Fairfax-Somerville-116050788x1-56aa24975f9b58b7d000fb93](https://github.com/user-attachments/assets/b6e8fd6b-a461-4a25-87d1-521f042a1b97)
+
+
+**### References**
+Chapman, A. (2004). Mary Somerville: Pioneering pragmatist. Sutton Publishing.
+Secord, J. (2018). Mary Somerville’s vision of science. Physics Today, 71(1), 46–52. https://doi.org/10.1063/PT.3.3810
