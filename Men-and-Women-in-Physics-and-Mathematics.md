@@ -24,4 +24,5 @@ Somerville expanded upon Laplace's celestial mechanics to reveal the universalit
 
 
 Chapman, A. (2004). Mary Somerville: Pioneering pragmatist. Sutton Publishing.
+
 Secord, J. (2018). Mary Somerville’s vision of science. Physics Today, 71(1), 46–52. https://doi.org/10.1063/PT.3.3810
