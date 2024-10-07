@@ -4,6 +4,11 @@ The 17th century marked a pivotal period in the history of mathematics. During t
 
 Sir THY ISSAC NEWTON was an English physicist and mathematician who was the culminating figure of the scientific revolution of the 17th century. The Quaestiones revealed that Newton had discovered a new conception of nature that provided the framework of the scientific revolution. His law of universal gravitation when he found the falling apple set in motion his quest to explain gravity, the three laws of motion, and the intention of the reflecting telescope as a response to the limitations of the popular refracting telescope
 
+![image](https://github.com/user-attachments/assets/0682ee19-0058-406d-9cb7-5710b1324771)
+
+Isaac Newton, drawn in 1974 by Jean-Léon Huens, was at the heart of the scientific revolution. Credit: National Geographic Creative/Bridgeman Images
+
+
 
 # **The Renaissance**
 
