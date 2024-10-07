@@ -3,12 +3,15 @@
 ## The Impact of Zero and Cartesian Planes on Religion
 Rene Descartes had a huge impact on the connect between Religion and the Idea of Zero. In 1637, Descartes published _La Geometrie_ where he was solving geometrical problems algebraically using x- and y- coordinates. This lead to the idea of the number line and Cartesian plane we know today. When looking at the Cartesian plane and number line, Descartes battled with the idea of zero because that would mean he accepted the idea of the void and the ideas that God did not exist. As Descartes put zero at the center of his number line, he would then seek proof of God in the void and the infinite. Because zero was at the center of the coordinate system, zero was implicit in each geometric shape and Descartes believed zero and the infinite was also implicit to God's domain. Since there is a concept of infinity, Descartes argued that God, an infinite and perfect being, must exist.
 
+![](https://th.bing.com/th/id/OIP.VTpPpxt8q5RvS26a7qvoswHaJA?rs=1&pid=ImgDetMain)
+![](https://th.bing.com/th/id/OIP.6rvt8aMVv24bkJSLehVRUwHaHa?rs=1&pid=ImgDetMain)
 
 ## The Enlightenment's Impact
 The era of The Enlightenment is dedicated to human progress and the advancement of the natural sciences. It was a time where ideas concerning God, reason, nature, and humanity were integrated into a worldview that developed and questioned the ideas of art, philosophy and politics. During this time, Enlightenment thinkers were celebrating reason and improving their way of life. Methodology developed within the sciences and mathematics and developed new ways of reasoning. The great minds behind the Enlightenment proved that mathematical reasoning was the way to go for establishing truth and not through religion.  
 
 ### Isaac Newton's Impact on Science
 Isaac Newton's had a huge impact on science and mathematics with _Principia Mathematica_ (1687) which describes the diversity of physical phenomena. Newton's ideas were a driving force of the intellectual activity of the 18th century and a model for the research done by Enlightenment thinkers. Newton's success in mathematics with the motion of planets caused an uproar on the ideas of a personal God and individual salvation that were central ideas to Christianity. 
+
 
 ### Baruch Spinoza's Impact on Science
 Spinoza attacked the ideas of the traditional role of God in human affairs, suggesting God does not interfere with daily life. He was greatly interested in science and believed that by using reason and studying nature, we can learn more about ourselves. He believed that the key to discovering and experiencing God is philosophy and science, and not in a religious or worshipful way. Spinoza believes that science and religion cannot reconcile and that our beliefs should be based on scientific research. 
