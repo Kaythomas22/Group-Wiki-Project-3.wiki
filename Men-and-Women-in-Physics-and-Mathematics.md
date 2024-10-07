@@ -32,6 +32,10 @@ Somerville expanded upon Laplace's celestial mechanics to reveal the universalit
 
 ![Mary-Fairfax-Somerville-116050788x1-56aa24975f9b58b7d000fb93](https://github.com/user-attachments/assets/b6e8fd6b-a461-4a25-87d1-521f042a1b97)
 
+# ![Mechanism of the Heavens](https://github.com/user-attachments/assets/a6e84153-8cc1-4225-8ce5-fee3e395551d)
+The following picture is page 44 of Mary Somerville's book, _Mechanism of the Heavens_ where she examined a simple pendulum and the workings of the solar system more generally. 
+
+
 
 ### References
 
