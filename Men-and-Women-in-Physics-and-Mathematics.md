@@ -1,8 +1,7 @@
 # Sir Isaac Newton
 
 Isaac Newton was an English physicist, mathematician, and astronomer, recognized as one of the most influential scientists in history. He lived during the Enlightenment, a period marked by a growing emphasis on questioning traditional beliefs and applying reason. Newton employed mathematics, experiments, and the scientific method to explore and test his ideas. He was particularly fascinated by the challenges of quantifying phenomena that were in constant flux. In mathematics, he sought to determine how to measure the area under a curve that varied at every point, which he referred to as "fluxions," a term that later evolved into calculus (Royston, 2015). During the years of the plague, Newton worked on his published book, _Philosophiae Naturalis Principia Mathematica_, released in 1687, in which he presented his three Laws of Motion and his use of calculus; these laws remained unchallenged for two centuries. Newton was able to build innovative concepts in both motion and gravity by using calculus, which he introduced. This technique allowed Newton to accurately measure the continual changes in physical systems (Royston, 2015).
-
-## # ![CNX_UPhysics_05_03_ExtForce](https://github.com/user-attachments/assets/927d7a9a-878c-477a-ad58-4aadf5b61ba7)
+![CNX_UPhysics_05_03_ExtForce](https://github.com/user-attachments/assets/927d7a9a-878c-477a-ad58-4aadf5b61ba7)
 In part A of the photo, a man is pushing the car, and the forces of the man's push, the car's weight, normal force, and the frictional force act on the car. In part B, the free body diagram connects all these forces to show the net force which results in acceleration. Newton's Laws of Motion, which he developed in his _Principia Mathematica_, describes the way forces impact an object's motion. Newton demonstrated how forces lead to acceleration and how they may be analyzed and mathematically studied by using calculus to define these physical processes.  
 
 
