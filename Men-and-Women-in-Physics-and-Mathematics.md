@@ -12,11 +12,6 @@ In the Principia, Newton used mathematical reasoning to establish his principles
 ## ![newton calc](https://github.com/user-attachments/assets/8a5e1f28-4df6-4951-a03a-527a474685bd)
 The following picture is of Isaac Newton's handwritten notes on The Laws of Motion and Gravity in _Philosophiae Naturalis Principia Mathematica_
 
-## References
-
-Norton, J. D. (2020). Isaac Newton's Philosophiæ Naturalis Principia Mathematica. In E. N. Zalta (Ed.), The Stanford Encyclopedia of Philosophy (Winter 2020 Edition). https://plato.stanford.edu/entries/newton-principia/
-
-Royston, A. (2015). Sir Isaac Newton: Overlord of gravity. Gareth Stevens Publishing LLLP. https://ebookcentral.proquest.com/lib/shsu/detail.action?docID=5538086
 
 
  # Mary Somerville
@@ -39,6 +34,9 @@ The following picture is page 44 of Mary Somerville's book, _Mechanism of the He
 
 ### References
 
+Norton, J. D. (2020). Isaac Newton's Philosophiæ Naturalis Principia Mathematica. In E. N. Zalta (Ed.), The Stanford Encyclopedia of Philosophy (Winter 2020 Edition). https://plato.stanford.edu/entries/newton-principia/
+
+Royston, A. (2015). Sir Isaac Newton: Overlord of gravity. Gareth Stevens Publishing LLLP. https://ebookcentral.proquest.com/lib/shsu/detail.action?docID=5538086
 
 Chapman, A. (2004). Mary Somerville: Pioneering pragmatist. Sutton Publishing.
 
