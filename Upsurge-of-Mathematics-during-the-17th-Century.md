@@ -9,6 +9,7 @@ John Napier, a Scottish mathematician, made significant contributes to mathemati
 #### **Simon Stevin Decimal Fractions**
 Simon Stevin, a Flemish mathematician, made by serval important contributes to mathematics in the early 17th centuries. Stevin publish small pamphlet, called _[La Thiende](https://www.britannica.com/topic/La-Thiende) (“The Tenth”)_, where he introduces a clear and systematic approach that helped standardize decimal representation. In which he presented an elementary and thorough account of decimal fractions. The decimal system in mathematics positional numeric system employing 10 as the base and requiring 10 different numerals, the digits 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. This work laid the foundation for using decimal in everyday calculations.   
 
+
 # **The Renaissance**
 
 The building of ideals of the Renaissance encourages the development of individual discovery and critical thinking. During this time scientists were becoming their unique discipline and philosophers began to concern themselves more with questions of “how” the world and the universe work. During this period the practical nature of the movement led to the development of the scientific method as the leading minds of the time sought to pose questions, formulate answers, and test their ideas in ways that their peers could repeat. 
