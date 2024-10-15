@@ -13,6 +13,8 @@ Simon Stevin, a Flemish mathematician, made by serval important contributes to m
 
 The building of ideals of the Renaissance encourages the development of individual discovery and critical thinking. During this time scientists were becoming their unique discipline and philosophers began to concern themselves more with questions of “how” the world and the universe work. During this period the practical nature of the movement led to the development of the scientific method as the leading minds of the time sought to pose questions, formulate answers, and test their ideas in ways that their peers could repeat. 
 
+# **Conclusion**
+
 ### **References**
 Encyclopædia Britannica, inc. (2024, October 13). Mathematics in the 17th and 18th centuries. Encyclopædia Britannica. https://www.britannica.com/science/mathematics/Mathematics-in-the-17th-and-18th-centuries 
 
