@@ -20,7 +20,7 @@ Isaac Newton's had a huge impact on science and mathematics with _Principia Math
 
 ![](https://hips.hearstapps.com/hmg-prod/images/gettyimages-90733811.jpg?crop=0.75xw:1xh;center,top&resize=500:*)
 
-Above is a picture of Isaac Newton.
+Above is a picture of Isaac Newton. He had a huge impact on the ideas of physics and mathematics during The Enlightenment. 
 
 ![](https://nhsjs.com/wp-content/uploads/2023/09/orbi.png)
 
@@ -31,13 +31,18 @@ Spinoza attacked the ideas of the traditional role of God in human affairs, sugg
 
 ![](https://www.philosophybasics.com/photos/spinoza.jpg)
 
+Above is a picture of Baruch Spinoza. His beliefs attacked the ideas of the traditional role of God and was divided between the ideas of religion and science.
+
 ## The Connection Between Probability and Religion (Pascal's Wager)
 Blaise Pascal was a mathematician that investigated the ideas of the void with the vacuum as well as help developing probability theory. Pascal was able to combine the ideas of probability theory with zero and infinity and found God. Pascal had a spiritual awakening in 1654 and abandoned the ideas of science and mathematics. A big argument of Pascal's was that it was best to believe in God because it was a good bet. When using probability to identify God's existence, he compared Christianity and Atheism. He compared the probability of going to Heaven (infinity) or Hell (negative infinity) and stated "a wise person would clearly choose Christianity instead of Atheism." In this scenario, Science and Religion were reconciled in the ideas of the afterlife and connection between probability and choosing the best option. Pascal was able to connect his beliefs in science and religion and in this way, reconnected the two ideas.
 
 ![](https://render.fineartamerica.com/images/rendered/default/poster/6.5/8/break/images-medium-5/blaise-pascal-paul-d-stewart.jpg)
 
+Above is a picture of Blaise Pascal. His contribution to the ideas of science and religion and based on Pascal's Wager, where he determine the likelihood of beliefs.
+
 ![](https://www.kylegiddon.com/images/pascal/d1c.png)
 
+This is one depiction of Pascal's Wager.
 
 ## Conclusion
 When looking at these examples, it is easy to see the ups and downs between science and religion between 1600-1800 AD. Scientist and Enlightenment thinkers were having new ideas that were combatting various religious beliefs. Descartes fought the link between the existence of God and science when determining the placement for zero on the Cartesian plane. The Enlightenment caused people to start thinking outside of their religious beliefs to understand their existence. Both Newton and Spinoza were influential in the Enlightenment and helped people understand the reasoning behind different topics. Pascal made huge contributions to the ideas of probability and its connection to religious beliefs. In some ways, Science and Religion can be reconciled in peaceful ways, but during the Enlightenment, people were questioning their beliefs, which lead to scientific discoveries and questioning religion.
