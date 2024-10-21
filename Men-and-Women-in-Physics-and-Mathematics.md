@@ -21,7 +21,7 @@ In her book _Mechanism of the Heavens_, Mary Somerville expanded on the theories
 
 Somerville expanded upon Laplace's celestial mechanics to reveal the universality of these rules governing the motion of all bodies in space, as well as to provide a deeper knowledge of planetary and cometary movement. Her contributions advanced the integration of physics and mathematics in the study of the cosmos and set important foundations for the field of astronomy in the future.
 ![mary somerville](https://github.com/user-attachments/assets/0769ece0-1260-4fdf-95a2-2d2f4bc406b0)
-![Earth moon sun](https://github.com/user-attachments/assets/a199e510-aeb4-4752-8833-cba4715178cd) One of the gravitational interactions that Somerville worked to explain using the Newtonian framework is the motion of the Moon around the Earth and the Earth around the Sun. This picture illustrates the kinds of planetary phenomena (such as orbits, gravitational pull, and the influence of the Sun and Earth on the Moon) that Somerville's work attempted to make more understandable.
+![Earth moon sun](https://github.com/user-attachments/assets/a199e510-aeb4-4752-8833-cba4715178cd) One of the gravitational interactions that Somerville worked to explain using the Newtonian framework is the motion of the Moon around the Earth and the Earth around the Sun. This picture illustrates the kinds of planetary phenomena (such as orbits, gravitational pull, and the influence of the Sun and Earth on the Moon) that Somerville strived to make more understandable. 
 
 ## References
 
