@@ -2,13 +2,13 @@
 Between 1600-1800 AD, Religion and Science were heavily divided, or were they? Below we will discover the new possibilities of Science and Religion reconciling or continuing to divide through the impact of the ideas of zero and cartesian planes, The Enlightenment, and the connections between religion and probability.
 # Examples of How Science and Religion Have Reconciled/Divided
 ## The Impact of Zero and Cartesian Planes on Religion
-Rene Descartes had a huge impact on the connect between Religion and the idea of Zero. In 1637, Descartes published _La Geometrie_ where he was solving geometrical problems algebraically using x- and y- coordinates (Eldridge, n.d.). The idea of the Cartesian plane came about, allegedly, while Descartes was looking up at his ceiling when he saw a fly and wondered how he could use numbers to describe the position of the fly (Eldridge, n.d.) This lead to the idea of the number line and Cartesian plane we know today. When looking at the Cartesian plane and number line, Descartes battled with the idea of zero because that would mean he accepted the idea of the void and the ideas that God did not exist. As Descartes put zero at the center of his number line, he would then seek proof of God in the void and the infinite. Because zero was at the center of the coordinate system, zero was implicit in each geometric shape and Descartes believed zero and the infinite was also implicit to God's domain. Since there is a concept of infinity, Descartes argued that God, an infinite and perfect being, must exist.
+Rene Descartes had a huge impact on the connect between Religion and the idea of Zero. In 1637, Descartes published _La Geometrie_ where he was solving geometrical problems algebraically using x- and y- coordinates (Eldridge, n.d.). The idea of the Cartesian plane came about, allegedly, while Descartes was looking up at his ceiling when he saw a fly and wondered how he could use numbers to describe the position of the fly (Eldridge, n.d.). This lead to the idea of the number line and Cartesian plane we know today. When looking at the Cartesian plane and number line, Descartes battled with the idea of zero because that would mean he accepted the idea of the void and the ideas that God did not exist (Seife, 2019). As Descartes put zero at the center of his number line, he would then seek proof of God in the void and the infinite. Because zero was at the center of the coordinate system, zero was implicit in each geometric shape and Descartes believed zero and the infinite was also implicit to God's domain (Seife, 2019). Since there is a concept of infinity, Descartes argued that God, an infinite and perfect being, must exist. Descartes was able to connect the ideas of God and the ideas of zero/infinity. He may have battled with his beliefs, but he finally came to a conclusion of a connection between his religious beliefs and the cartesian plane.
 
 ![](https://imgc.artprintimages.com/img/print/unknown-rene-descartes-french-philosopher-and-mathematician-1835_u-l-q1n106d0.jpg?artHeight=550&artPerspective=n&artWidth=550&background=fbfbfb)
 
 Above is an image of Rene Descartes who published _La Geometrie_ which led to the development of the xy- coordinate plane.
 
-![](https://th.bing.com/th/id/OIP.6rvt8aMVv24bkJSLehVRUwHaHa?rs=1&pid=ImgDetMain)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Cartesian-coordinate-system.svg/640px-Cartesian-coordinate-system.svg.png)
 
 An image of the coordinate plane we know today.
 
@@ -39,3 +39,6 @@ Nadler, S. (2023, November 8). _Baruch Spinoza_. Stanford Encyclopedia of Philos
 
 Seife, C. (2019). Chapter 4 The Infinite God of Nothing: The Theology of Zero. _In Zero: The Biography of a Dangerous Idea_ (pp. 83–103). Profile. 
 ### Photo References
+_Rene Descartes French philosopher #1 by print collector_. Photos.com. (n.d.). https://photos.com/featured/1-rene-descartes-french-philosopher-print-collector.html 
+
+Wikimedia. (n.d.). https://upload.wikimedia.org/wikipedia/commons/0/0e/Cartesian-coordinate-system.svg 
